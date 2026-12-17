@@ -6,14 +6,17 @@ Most software asks you to put your records somewhere else and then rents them ba
 MiCyte is the other arrangement: the store is yours, it runs where you put it, and the tools
 that read it are open source under the **AGPL-3.0**.
 
-### The four repositories, and what each one is for
+### The repositories, and what each one is for
 
 | | |
 |---|---|
 | **[MiCyte](https://github.com/MiCyte/MiCyte)** | **the software.** The store, its structures, and the 80-odd tools that read and write it. This is the one you install. It depends on no hosting service and needs no account. |
-| **[Gadgets](https://github.com/MiCyte/Gadgets)** | **the apps**, as declarations. An app — Almanac, Brevat, PIM, Quiar — is a named set of tools plus the documents it needs. A declaration **enables; it never adds code**: every tool it names is already in the package you are running. |
+| **[Gadgets](https://github.com/MiCyte/Gadgets)** | **the apps**, as declarations. An app — Almanac, ERP, Client Portal, CRM, Taxes — is a named set of tools plus the documents it needs. A declaration **enables; it never adds code**: every tool it names is already in the package you are running. |
 | **[TXA](https://github.com/MiCyte/TXA)** | **the taxonomy.** The biological classification tree the growing tools read: what a crop is, what it descends from, and what is known about it. |
 | **[Registrar](https://github.com/MiCyte/Registrar)** | **the registry.** How places, entities and administrative regions are addressed, and what is published about them. |
+| **[Datasets](https://github.com/MiCyte/Datasets)** | **the public feeds.** The datum files micyte.com serves, such as the Almanac's taxonomy and the contact-card registry, each with a history of its own. |
+| **[Mobile](https://github.com/MiCyte/Mobile)** | **the phone app.** A hosted MiCyte instance on an iPhone: the same pages as the web, in a native shell. |
+| **[Hardware](https://github.com/MiCyte/Hardware)** | **a draft standard for devices.** How an instance names its hardware: a device's id is its place in the wiring, and a junction routes a frame by comparing bits. The page, a reference, the vectors and a model of a wiring kept in one file. It is worked out there first and joins the core when it is settled. |
 
 ### Why there is no app store here
 

@@ -10,8 +10,8 @@ that read it are open source under the **AGPL-3.0**.
 
 | | |
 |---|---|
-| **[MiCyte](https://github.com/MiCyte/MiCyte)** | **the software.** The store, its structures, and the 80-odd tools that read and write it. This is the one you install. It depends on no hosting service and needs no account. |
-| **[Gadgets](https://github.com/MiCyte/Gadgets)** | **the apps**, as declarations. An app — Almanac, ERP, Client Portal, CRM, Taxes — is a named set of tools plus the documents it needs. A declaration **enables; it never adds code**: every tool it names is already in the package you are running. |
+| **[MiCyte](https://github.com/MiCyte/MiCyte)** | **the software, and the standards it is built on.** The store, its structures, the tools that read and write it, and a shell that runs on your own machine. This is the one you install. It depends on no hosting service and needs no account. Its `docs/standards/` holds **MSS** (a document as bits) and **MPI** (how a device or a script calls a store), each with a reference and test vectors. |
+| **[Gadgets](https://github.com/MiCyte/Gadgets)** | **the apps that ship**, as declarations. Each one — Almanac, ERP, Client Portal, CRM, Taxes — is a package: a named set of tools plus the documents it needs. A declaration **enables; it never adds code**: every tool it names is already in the package you are running. |
 | **[TXA](https://github.com/MiCyte/TXA)** | **the taxonomy.** The biological classification tree the growing tools read: what a crop is, what it descends from, and what is known about it. |
 | **[Registrar](https://github.com/MiCyte/Registrar)** | **the registry.** How places, entities and administrative regions are addressed, and what is published about them. |
 | **[Datasets](https://github.com/MiCyte/Datasets)** | **the public feeds.** The datum files micyte.com serves, such as the Almanac's taxonomy and the contact-card registry, each with a history of its own. |
@@ -29,8 +29,14 @@ code-distribution channel without signatures is a supply-chain problem. Until th
 signing story worth trusting, the thing you can download is the declaration, and the code
 arrives the way code should: in a release you can read.
 
+An app of your own is a different thing, and you can write one today: four files that bring
+no code a server runs, keep their records on your own tree, and are drawn in a frame that
+can reach nothing else. [Writing an app](https://micyte.com/wiki/85-writing-an-app).
+
 ### Where to start
 
+- **Making something** — [micyte.com/wiki](https://micyte.com/wiki): a document, a type of your
+  own, a theme, a lens, an app, and where each is made today.
 - **Running it** — [MiCyte/MiCyte](https://github.com/MiCyte/MiCyte), `README.md`, then `docs/`.
 - **Contributing** — [`docs/CONTRIBUTING.md`](https://github.com/MiCyte/MiCyte/blob/main/docs/CONTRIBUTING.md).
   Read the first section: that repository is a **generated cut**, which changes what a pull

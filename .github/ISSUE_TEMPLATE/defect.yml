@@ -1,0 +1,38 @@
+name: Something does not work
+description: The software, a page or a file does something other than what it says.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: 'For the software: python -c "import micyte; print(micyte.__version__)". Otherwise the commit or the date you read the page.'
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+      description: The commands as you typed them, or the page and what you pressed.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The whole message, as text. A refusal's wording is the fastest way to find it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what told you to expect it
+      description: The page, the README or the standard's section that says so. If nothing says so, say that.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where it ran
+      description: Operating system and Python version, or the browser and the device.

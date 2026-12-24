@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A security problem
+    url: https://github.com/MiCyte/.github/blob/main/SECURITY.md
+    about: Report it privately. Do not open an issue for it.
+  - name: Writing an app of your own
+    url: https://micyte.com/wiki
+    about: The wiki has the page. You do not need to change any repository here to write one.

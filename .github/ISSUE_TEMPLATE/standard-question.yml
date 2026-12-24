@@ -1,0 +1,34 @@
+name: A question about the standard
+description: A page of MSS, MPI or a hardware draft is unclear, or disagrees with its reference or its vectors.
+body:
+  - type: input
+    id: page
+    attributes:
+      label: The page and the section
+      description: 'For example: docs/standards/mpi/frame.md, section 6.'
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of question
+      options:
+        - The page does not say what an implementation must do here
+        - The page and the reference implementation disagree
+        - The page and a test vector disagree
+        - Two pages disagree
+        - I am writing a second implementation and need a case the vectors do not have
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: Quote the sentence. If a vector is involved, name it and give the bytes you read and the bytes you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: implementing
+    attributes:
+      label: What you are building
+      description: Optional. A decoder, firmware, an app. It helps to know which reader the page failed.
